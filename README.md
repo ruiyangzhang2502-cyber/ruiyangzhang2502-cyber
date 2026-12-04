@@ -9,6 +9,7 @@ Research interests: intelligent optimization algorithms, machine learning theory
 - [system-identification-benchmark](https://github.com/ruiyangzhang2502-cyber/system-identification-benchmark) — RLS / SG / MISG / RML benchmark for ARX identification under correlated noise (Python, Typst report).
 - [forgetting-factor-research](https://github.com/ruiyangzhang2502-cyber/forgetting-factor-research) — theory and experiments on the forgetting factor as an effective step size in online learning and system identification.
 - [sparse-recovery-solvers](https://github.com/ruiyangzhang2502-cyber/sparse-recovery-solvers) — ISTA / FISTA / ADMM for sparse signal recovery, with configurable sweeps and tests.
+- [lista-sparse-coding](https://github.com/ruiyangzhang2502-cyber/lista-sparse-coding) — LISTA deep-unfolding experiments for sparse coding: depth, weight-sharing and learning-rate sweeps.
 
 ## Problem-driven projects
 
